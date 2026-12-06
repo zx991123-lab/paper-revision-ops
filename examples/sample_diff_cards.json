@@ -1,0 +1,42 @@
+{
+  "title": "Sample Section 0–1 Red-Black Replacement Checklist (V1.0 -> V1.1)",
+  "subtitle": "Comparison Scope: Draft V1.0 -> Revised V1.1 (Abstract & Introduction)",
+  "scope_notes": [
+    "**1. Source Files**: Compared Draft V1.0 against Revised V1.1.",
+    "**2. Color Legend**: Black = unchanged; ~~red strikethrough~~ = deleted; ++red bold underline++ = added; **green box** = copy-ready clean text."
+  ],
+  "cards": [
+    {
+      "id": "Item 0-01",
+      "section": "S0",
+      "location": "Abstract | Sentence 2",
+      "change_type": "Unit & Scope Fix",
+      "badge_color": "991B1B",
+      "summary": "Clarify evaluation window and switch velocity unit to m·s^{-1}",
+      "diff": "Within the ++wall-free ++0–30 ms window, the RMS error stayed below 0.024 ~~m/s~~++m·s^{-1}++.",
+      "clean": "Within the wall-free 0–30 ms window, the RMS error stayed below 0.024 m·s^{-1}.",
+      "note": "Aligns unit notation with SI exponent conventions across the manuscript."
+    },
+    {
+      "id": "Item 1-01",
+      "section": "S1",
+      "location": "Section 1 | Paragraph 2, Final Sentence",
+      "change_type": "Citation Addition",
+      "badge_color": "1E40AF",
+      "summary": "Add verified 2026 reference to strengthen state-of-the-art positioning",
+      "diff": "Previous models ~~rarely~~++only partially++ captured shape-induced lift++ (Smith et al., 2026)++.",
+      "clean": "Previous models only partially captured shape-induced lift (Smith et al., 2026).",
+      "note": "DOI verified via citation-checker before locking."
+    }
+  ],
+  "appendix_tables": [
+    {
+      "title": "Appendix Table A: Formula Numbering Sync",
+      "headers": ["Equation", "Old No.", "New No.", "Note"],
+      "col_widths": [3638, 1500, 1500, 3000],
+      "rows": [
+        ["Modified drag equation", "(14)", "(16)", "Shifted after splitting A_{proj} and R_{A}"]
+      ]
+    }
+  ]
+}
